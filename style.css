@@ -118,3 +118,54 @@ body {
 .buttons .button:hover {
     background-color: #0e4bf1;
 }
+
+
+
+@media (max-width: 768px) {
+  .profile-card {
+    max-width: 400px;
+    padding: 25px 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .profile-card {
+    max-width: 90%;
+    padding: 20px 15px;
+  }
+
+  .text-data .name {
+    font-size: 20px;
+  }
+
+  .text-data .job {
+    font-size: 14px;
+  }
+
+  .profile-card .buttons {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .buttons .button {
+    width: 100%;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+@media (max-width: 350px) {
+  .media-buttons .link {
+    height: 30px;
+    width: 30px;
+    font-size: 15px;
+    margin: 0 5px;
+  }
+
+  .buttons .button {
+    padding: 8px 16px;
+    font-size: 13px;
+  }
+}
